@@ -1,0 +1,92 @@
+/* Pagina pessoal do Luciano - CSS proprio, sem CDN, funciona offline */
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #1f2328;
+  background: #f6f8fa;
+  line-height: 1.6;
+}
+
+.topo {
+  text-align: center;
+  padding: 3rem 1rem 2rem;
+  background: linear-gradient(135deg, #0d1117, #1f6feb);
+  color: #fff;
+}
+.avatar {
+  width: 88px;
+  height: 88px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: #fff;
+  color: #1f6feb;
+  font-size: 2.6rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.topo h1 { margin: 0.25rem 0; font-size: 2rem; }
+.subtitulo { margin: 0.25rem 0 1.25rem; color: #c9d6f2; }
+.botao {
+  display: inline-block;
+  background: #238636;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;
+  border-radius: 0.5rem;
+}
+.botao:hover { background: #2ea043; }
+
+.container { max-width: 860px; margin: 0 auto; padding: 1rem; }
+section { margin: 2rem 0; }
+h2 {
+  border-bottom: 2px solid #d0d7de;
+  padding-bottom: 0.35rem;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.tags li {
+  background: #ddf4ff;
+  color: #0969da;
+  border-radius: 999px;
+  padding: 0.25rem 0.8rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.grade {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+}
+.card {
+  background: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 0.6rem;
+  padding: 1.1rem 1.25rem;
+}
+.card h3 { margin-top: 0; font-size: 1.05rem; }
+.card a { color: #0969da; text-decoration: none; }
+.card a:hover { text-decoration: underline; }
+.card p { margin-bottom: 0; color: #424a53; }
+
+.rodape {
+  text-align: center;
+  color: #656d76;
+  padding: 1.5rem 1rem;
+  border-top: 1px solid #d0d7de;
+  margin-top: 2rem;
+}
+.rodape a { color: #0969da; }
